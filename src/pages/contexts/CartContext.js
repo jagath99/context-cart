@@ -18,7 +18,7 @@ export const CartProvider = ({ children }) => {
   
     const addItem = (item) => {
         const product = products.find((p) => p.id === item.id);
-        if (!product || product.quantity === 0) return; // out of stock
+        if (!product || product.quantity === 0) return; 
     
 
         setProducts((prev) =>

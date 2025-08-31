@@ -6,7 +6,7 @@ export default function Home() {
     const { products, addItem } = useCart();
   return (
     <div>
-        <h1>Home Page</h1>
+        <h1>Items</h1>
         {products?.map(p => <ItemCard key={p?.id} item={p} onAdd={addItem} />)}
     </div>
   )
